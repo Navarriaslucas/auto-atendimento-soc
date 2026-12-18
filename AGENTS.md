@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+
+## Attached design system
+- Use local components from `@/design-system/remix-of-altamed-color-and-canvas-d49cbf` and its documented tokens; do not modify managed library files, so updates remain safe.
+- Load the library stylesheet after Tailwind in `src/styles.css` without redefining its theme; the attached library must own visual values.
