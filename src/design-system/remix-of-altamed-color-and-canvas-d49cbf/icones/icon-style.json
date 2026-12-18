@@ -1,0 +1,112 @@
+{
+ "name": "orkesstra-linha-suave",
+ "grid": 24,
+ "live": 20,
+ "paint": "stroke",
+ "stroke": {
+  "width": 1.75,
+  "linecap": "round",
+  "linejoin": "round"
+ },
+ "radius": {
+  "outer": 3,
+  "inner": 1.2
+ },
+ "prefix": "oi",
+ "tones": {
+  "line": {
+   "fallbackOpacity": 1
+  },
+  "tint": {
+   "fallback": "currentColor",
+   "fallbackOpacity": 0.16
+  }
+ },
+ "palette": {
+  "light": {
+   "default": {
+    "line": "#5B6B7B",
+    "tint": "#5B6B7B2B"
+   },
+   "hover": {
+    "line": "#126F6A",
+    "tint": "#20837433"
+   },
+   "active": {
+    "line": {
+     "hex": "#208374",
+     "token": "--primary"
+    },
+    "tint": "#20837440"
+   },
+   "disabled": {
+    "line": "#B4BEC8",
+    "tint": "#B4BEC826"
+   }
+  },
+  "dark": {
+   "default": {
+    "line": "#9DB0C2",
+    "tint": "#9DB0C233"
+   },
+   "hover": {
+    "line": "#33BDA5",
+    "tint": "#33BDA533"
+   },
+   "active": {
+    "line": "#33BDA5",
+    "tint": "#33BDA547"
+   },
+   "disabled": {
+    "line": "#5A6878",
+    "tint": "#5A687826"
+   }
+  }
+ },
+ "sizes": [
+  16,
+  20,
+  24
+ ],
+ "darkMode": "class",
+ "darkSelector": [
+  ".dark"
+ ],
+ "primaryCheck": true,
+ "context": {
+  "font": "'DM Sans', sans-serif",
+  "radius": 12,
+  "brand": "#208374",
+  "onBrand": "#FFFFFF",
+  "surface": "#FFFFFF",
+  "sidebar": "#F4F8F8",
+  "text": "#16202B",
+  "border": "#E1E8EC",
+  "surfaceDark": "#0E1620",
+  "sidebarDark": "#121C27",
+  "textDark": "#E6EDF3",
+  "borderDark": "#243241"
+ },
+ "rationale": [
+  {
+   "decision": "linha 1.75 com cantos redondos",
+   "because": "o app usa Lucide (linha, traço 2); 1.75 fica mais fino e elegante e ainda legível a 16 px",
+   "source": "scan: Lucide 275 importações"
+  },
+  {
+   "decision": "tom suave atrás da linha",
+   "because": "dá volume e identidade sem perder a leitura em linha; o tom é a cor primária com 16% de opacidade",
+   "source": "src/styles.css --primary"
+  },
+  {
+   "decision": "cor ativa = --primary (teal)",
+   "because": "o item ativo do menu já usa a cor primária do Grupo Altamed",
+   "source": "src/styles.css:187"
+  },
+  {
+   "decision": "raio externo 3",
+   "because": "--radius é 12 px; cantos médios combinam com os cartões do app",
+   "source": "design-system/styles.css:65"
+  }
+ ]
+}

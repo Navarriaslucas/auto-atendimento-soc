@@ -1,0 +1,200 @@
+@import "tw-animate-css";
+@import "./icones/icons.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Design system — OrkeSSTra · Grupo Altamed Saúde Ocupacional
+ * Base: teal Altamed (#167A78 → #178C81 → #2DBBAD), texto #0F172A, apoio #64748B.
+ */
+
+@theme inline {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-brand: "Montserrat", "DM Sans", sans-serif;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-deep: var(--primary-deep);
+  --color-primary-glow: var(--primary-glow);
+  --color-primary-soft: var(--primary-soft);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-info: var(--info);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-on-brand: var(--on-brand);
+  --color-ink: var(--ink);
+  --color-ink-card: var(--ink-card);
+  --color-mint: var(--mint);
+  --color-field: var(--field);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  --radius: 0.75rem;
+  --background: oklch(0.977 0.006 247.9);      /* #F1F5F9 */
+  --foreground: oklch(0.208 0.042 265.8);      /* #0F172A */
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.208 0.042 265.8);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.208 0.042 265.8);
+  --primary: oklch(0.55 0.09 181);             /* #178C81 */
+  --primary-foreground: oklch(1 0 0);
+  --primary-deep: oklch(0.49 0.08 190);        /* #167A78 */
+  --primary-glow: oklch(0.72 0.12 178);        /* #2DBBAD */
+  --primary-soft: oklch(0.95 0.03 180);
+  --secondary: oklch(0.977 0.006 247.9);
+  --secondary-foreground: oklch(0.208 0.042 265.8);
+  --muted: oklch(0.94 0.01 250);
+  --muted-foreground: oklch(0.554 0.04 257);   /* #64748B */
+  --accent: oklch(0.95 0.03 180);
+  --accent-foreground: oklch(0.42 0.07 188);
+  --destructive: oklch(0.58 0.22 27);
+  --destructive-foreground: oklch(1 0 0);
+  --success: oklch(0.6 0.16 150);
+  --warning: oklch(0.7 0.16 70);
+  --info: oklch(0.6 0.19 258);
+  --border: oklch(0.929 0.013 255.5);          /* #E2E8F0 */
+  --input: oklch(0.929 0.013 255.5);
+  --ring: oklch(0.55 0.09 181);
+  --on-brand: oklch(1 0 0);
+  --ink: oklch(0.15 0.025 265);                /* #090E1A */
+  --ink-card: oklch(0.19 0.03 262);            /* #0F1626 */
+  --chart-1: oklch(0.55 0.09 181);
+  --chart-2: oklch(0.72 0.12 178);
+  --chart-3: oklch(0.49 0.08 190);
+  --chart-4: oklch(0.7 0.16 70);
+  --chart-5: oklch(0.554 0.04 257);
+  --gradient-brand: linear-gradient(135deg, var(--primary-deep), var(--primary) 50%, var(--primary-glow));
+  /* Identidade 2026 (tela de login OrkeSSTra) */
+  --mint: oklch(0.975 0.012 180);              /* fundo menta da área de acesso */
+  --field: oklch(0.975 0.006 220);             /* preenchimento de campos */
+  --gradient-panel: linear-gradient(160deg, var(--primary-deep) 0%, var(--primary) 55%, oklch(0.62 0.1 179) 100%);
+  --gradient-action: linear-gradient(90deg, var(--primary-deep), var(--primary) 60%, oklch(0.6 0.1 178));
+  --dot-color: color-mix(in oklab, var(--primary) 14%, transparent);
+  --shadow-soft: 0 1px 2px oklch(0.2 0.04 265 / 6%), 0 8px 24px -12px oklch(0.2 0.04 265 / 12%);
+  --shadow-brand: 0 10px 30px -12px color-mix(in oklab, var(--primary) 45%, transparent);
+  --sidebar: oklch(1 0 0);
+  --sidebar-foreground: oklch(0.208 0.042 265.8);
+  --sidebar-primary: oklch(0.55 0.09 181);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.95 0.03 180);
+  --sidebar-accent-foreground: oklch(0.42 0.07 188);
+  --sidebar-border: oklch(0.929 0.013 255.5);
+  --sidebar-ring: oklch(0.55 0.09 181);
+}
+
+.dark {
+  --background: oklch(0.15 0.025 265);
+  --foreground: oklch(0.977 0.006 247.9);
+  --card: oklch(0.19 0.03 262);
+  --card-foreground: oklch(0.977 0.006 247.9);
+  --popover: oklch(0.19 0.03 262);
+  --popover-foreground: oklch(0.977 0.006 247.9);
+  --primary: oklch(0.72 0.12 178);
+  --primary-foreground: oklch(0.15 0.025 265);
+  --secondary: oklch(0.24 0.03 262);
+  --secondary-foreground: oklch(0.977 0.006 247.9);
+  --muted: oklch(0.24 0.03 262);
+  --muted-foreground: oklch(0.7 0.03 257);
+  --accent: oklch(0.26 0.04 200);
+  --accent-foreground: oklch(0.82 0.1 178);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 14%);
+  --ring: oklch(0.72 0.12 178);
+  --primary-soft: oklch(0.26 0.04 200);
+  --mint: oklch(0.17 0.025 230);
+  --field: oklch(0.22 0.03 255);
+  --dot-color: color-mix(in oklab, var(--primary) 22%, transparent);
+  /* Status mais claros para manter contraste sobre fundo escuro */
+  --destructive: oklch(0.7 0.19 25);
+  --destructive-foreground: oklch(0.15 0.025 265);
+  --success: oklch(0.78 0.15 155);
+  --warning: oklch(0.82 0.14 80);
+  --info: oklch(0.74 0.14 255);
+  /* Ação principal: termina no teal médio para o texto branco seguir legível */
+  --gradient-action: linear-gradient(90deg, oklch(0.42 0.07 190), oklch(0.5 0.085 183));
+  --shadow-soft: 0 1px 2px oklch(0 0 0 / 30%), 0 8px 24px -12px oklch(0 0 0 / 50%);
+  /* Barra lateral acompanha o modo escuro */
+  --sidebar: oklch(0.17 0.028 263);
+  --sidebar-foreground: oklch(0.9 0.01 250);
+  --sidebar-primary: oklch(0.72 0.12 178);
+  --sidebar-primary-foreground: oklch(0.15 0.025 265);
+  --sidebar-accent: oklch(0.26 0.04 200);
+  --sidebar-accent-foreground: oklch(0.85 0.1 178);
+  --sidebar-border: oklch(1 0 0 / 8%);
+  --sidebar-ring: oklch(0.72 0.12 178);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@utility bg-brand-gradient {
+  background-image: var(--gradient-brand);
+}
+@utility shadow-soft {
+  box-shadow: var(--shadow-soft);
+}
+@utility shadow-brand {
+  box-shadow: var(--shadow-brand);
+}
+@utility bg-panel-gradient {
+  background-image: var(--gradient-panel);
+}
+@utility bg-action-gradient {
+  background-image: var(--gradient-action);
+}
+/* Trama de pontos discreta usada no fundo menta do login */
+@utility bg-dots {
+  background-image: radial-gradient(var(--dot-color) 1px, transparent 1.2px);
+  background-size: 14px 14px;
+}
+/* Ondas de pontos do painel da marca (sobre o gradiente) */
+@utility bg-dot-wave {
+  background-image:
+    radial-gradient(ellipse 120% 60% at 70% 20%, oklch(1 0 0 / 10%), transparent 60%),
+    radial-gradient(oklch(1 0 0 / 14%) 0.8px, transparent 1px);
+  background-size: 100% 100%, 10px 10px;
+  mask-image: linear-gradient(to bottom, black 10%, transparent 75%);
+}

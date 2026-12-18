@@ -1,0 +1,531 @@
+{
+  "name": "@orkesstra/icones",
+  "style": "orkesstra-linha-suave",
+  "framework": "react",
+  "grid": 24,
+  "icons": [
+    {
+      "name": "dashboard",
+      "label": "Painel",
+      "group": "paineis",
+      "tags": [
+        "dashboard",
+        "inicio"
+      ],
+      "component": "DashboardIcon"
+    },
+    {
+      "name": "globe",
+      "label": "Global",
+      "group": "paineis",
+      "tags": [
+        "mundo",
+        "global"
+      ],
+      "component": "GlobeIcon"
+    },
+    {
+      "name": "map",
+      "label": "Mapa",
+      "group": "paineis",
+      "tags": [
+        "mapa",
+        "regiao"
+      ],
+      "component": "MapIcon"
+    },
+    {
+      "name": "building",
+      "label": "Empresa",
+      "group": "comercial",
+      "tags": [
+        "empresa",
+        "cliente"
+      ],
+      "component": "BuildingIcon"
+    },
+    {
+      "name": "users",
+      "label": "Pessoas",
+      "group": "comercial",
+      "tags": [
+        "pessoas",
+        "leads",
+        "equipe"
+      ],
+      "component": "UsersIcon"
+    },
+    {
+      "name": "mail",
+      "label": "E-mail",
+      "group": "comercial",
+      "tags": [
+        "email",
+        "mensagem"
+      ],
+      "component": "MailIcon"
+    },
+    {
+      "name": "trending-up",
+      "label": "Desempenho",
+      "group": "comercial",
+      "tags": [
+        "crescimento",
+        "meta"
+      ],
+      "component": "TrendingUpIcon"
+    },
+    {
+      "name": "funnel",
+      "label": "Funil",
+      "group": "comercial",
+      "tags": [
+        "funil",
+        "vendas"
+      ],
+      "component": "FunnelIcon"
+    },
+    {
+      "name": "file-signature",
+      "label": "Proposta",
+      "group": "comercial",
+      "tags": [
+        "proposta",
+        "contrato"
+      ],
+      "component": "FileSignatureIcon"
+    },
+    {
+      "name": "tags",
+      "label": "Preços",
+      "group": "comercial",
+      "tags": [
+        "precos",
+        "tabela"
+      ],
+      "component": "TagsIcon"
+    },
+    {
+      "name": "refresh",
+      "label": "Renovações",
+      "group": "comercial",
+      "tags": [
+        "renovar",
+        "atualizar"
+      ],
+      "component": "RefreshIcon"
+    },
+    {
+      "name": "check-square",
+      "label": "Tarefas",
+      "group": "comercial",
+      "tags": [
+        "tarefa",
+        "feito"
+      ],
+      "component": "CheckSquareIcon"
+    },
+    {
+      "name": "calendar",
+      "label": "Agenda",
+      "group": "agendas",
+      "tags": [
+        "agenda",
+        "data"
+      ],
+      "component": "CalendarIcon"
+    },
+    {
+      "name": "calendar-plus",
+      "label": "Agendar",
+      "group": "agendas",
+      "tags": [
+        "agendar",
+        "novo"
+      ],
+      "component": "CalendarPlusIcon"
+    },
+    {
+      "name": "calendar-clock",
+      "label": "Horários",
+      "group": "agendas",
+      "tags": [
+        "horario",
+        "exame"
+      ],
+      "component": "CalendarClockIcon"
+    },
+    {
+      "name": "calendar-range",
+      "label": "Período",
+      "group": "agendas",
+      "tags": [
+        "periodo",
+        "treinamento"
+      ],
+      "component": "CalendarRangeIcon"
+    },
+    {
+      "name": "stethoscope",
+      "label": "Saúde",
+      "group": "saude",
+      "tags": [
+        "saude",
+        "aso",
+        "exame"
+      ],
+      "component": "StethoscopeIcon"
+    },
+    {
+      "name": "bar-chart",
+      "label": "Relatórios",
+      "group": "paineis",
+      "tags": [
+        "grafico",
+        "relatorio"
+      ],
+      "component": "BarChartIcon"
+    },
+    {
+      "name": "clipboard",
+      "label": "Listas",
+      "group": "saude",
+      "tags": [
+        "lista",
+        "presenca"
+      ],
+      "component": "ClipboardIcon"
+    },
+    {
+      "name": "badge-check",
+      "label": "Certificados",
+      "group": "saude",
+      "tags": [
+        "certificado",
+        "selo"
+      ],
+      "component": "BadgeCheckIcon"
+    },
+    {
+      "name": "graduation-cap",
+      "label": "Treinamentos",
+      "group": "saude",
+      "tags": [
+        "curso",
+        "nr"
+      ],
+      "component": "GraduationCapIcon"
+    },
+    {
+      "name": "file-text",
+      "label": "Documentos",
+      "group": "documentos",
+      "tags": [
+        "documento",
+        "arquivo"
+      ],
+      "component": "FileTextIcon"
+    },
+    {
+      "name": "message",
+      "label": "Mensagens",
+      "group": "documentos",
+      "tags": [
+        "mensagem",
+        "chat"
+      ],
+      "component": "MessageIcon"
+    },
+    {
+      "name": "partners",
+      "label": "Parceiros",
+      "group": "documentos",
+      "tags": [
+        "parceiro",
+        "guia"
+      ],
+      "component": "PartnersIcon"
+    },
+    {
+      "name": "activity",
+      "label": "Atividade",
+      "group": "esocial",
+      "tags": [
+        "pulso",
+        "esocial"
+      ],
+      "component": "ActivityIcon"
+    },
+    {
+      "name": "send",
+      "label": "Enviar",
+      "group": "esocial",
+      "tags": [
+        "enviar",
+        "eventos"
+      ],
+      "component": "SendIcon"
+    },
+    {
+      "name": "alert-triangle",
+      "label": "Alerta",
+      "group": "esocial",
+      "tags": [
+        "alerta",
+        "pendencia"
+      ],
+      "component": "AlertTriangleIcon"
+    },
+    {
+      "name": "shield-check",
+      "label": "Proteção",
+      "group": "esocial",
+      "tags": [
+        "seguranca",
+        "procuracao"
+      ],
+      "component": "ShieldCheckIcon"
+    },
+    {
+      "name": "truck",
+      "label": "Campo",
+      "group": "campo",
+      "tags": [
+        "frota",
+        "campo"
+      ],
+      "component": "TruckIcon"
+    },
+    {
+      "name": "list-checks",
+      "label": "Ordens",
+      "group": "campo",
+      "tags": [
+        "ordens",
+        "servico"
+      ],
+      "component": "ListChecksIcon"
+    },
+    {
+      "name": "bot",
+      "label": "Robô",
+      "group": "agentes",
+      "tags": [
+        "robo",
+        "beto",
+        "ia"
+      ],
+      "component": "BotIcon"
+    },
+    {
+      "name": "megaphone",
+      "label": "Marketing",
+      "group": "comunicacao",
+      "tags": [
+        "marketing",
+        "campanha"
+      ],
+      "component": "MegaphoneIcon"
+    },
+    {
+      "name": "newspaper",
+      "label": "Newsletter",
+      "group": "comunicacao",
+      "tags": [
+        "jornal",
+        "newsletter"
+      ],
+      "component": "NewspaperIcon"
+    },
+    {
+      "name": "wallet",
+      "label": "Financeiro",
+      "group": "financeiro",
+      "tags": [
+        "carteira",
+        "financeiro"
+      ],
+      "component": "WalletIcon"
+    },
+    {
+      "name": "layers",
+      "label": "Planos",
+      "group": "financeiro",
+      "tags": [
+        "camadas",
+        "planos"
+      ],
+      "component": "LayersIcon"
+    },
+    {
+      "name": "shopping-cart",
+      "label": "Compras",
+      "group": "compras",
+      "tags": [
+        "carrinho",
+        "catalogo"
+      ],
+      "component": "ShoppingCartIcon"
+    },
+    {
+      "name": "receipt",
+      "label": "Pedidos",
+      "group": "compras",
+      "tags": [
+        "pedido",
+        "recibo"
+      ],
+      "component": "ReceiptIcon"
+    },
+    {
+      "name": "headset",
+      "label": "Atendimento",
+      "group": "administracao",
+      "tags": [
+        "atendimento",
+        "suporte"
+      ],
+      "component": "HeadsetIcon"
+    },
+    {
+      "name": "user-cog",
+      "label": "Usuários",
+      "group": "administracao",
+      "tags": [
+        "usuario",
+        "perfil"
+      ],
+      "component": "UserCogIcon"
+    },
+    {
+      "name": "settings",
+      "label": "Configurações",
+      "group": "administracao",
+      "tags": [
+        "config",
+        "ajustes"
+      ],
+      "component": "SettingsIcon"
+    },
+    {
+      "name": "life-buoy",
+      "label": "Ajuda",
+      "group": "suporte",
+      "tags": [
+        "ajuda",
+        "suporte"
+      ],
+      "component": "LifeBuoyIcon"
+    },
+    {
+      "name": "book-open",
+      "label": "Manual",
+      "group": "suporte",
+      "tags": [
+        "manual",
+        "livro"
+      ],
+      "component": "BookOpenIcon"
+    },
+    {
+      "name": "landmark",
+      "label": "Tributos",
+      "group": "financeiro",
+      "tags": [
+        "imposto",
+        "banco"
+      ],
+      "component": "LandmarkIcon"
+    },
+    {
+      "name": "scale",
+      "label": "Regras",
+      "group": "financeiro",
+      "tags": [
+        "balanca",
+        "regra"
+      ],
+      "component": "ScaleIcon"
+    },
+    {
+      "name": "plug",
+      "label": "Integrações",
+      "group": "administracao",
+      "tags": [
+        "integracao",
+        "api"
+      ],
+      "component": "PlugIcon"
+    },
+    {
+      "name": "history",
+      "label": "Histórico",
+      "group": "administracao",
+      "tags": [
+        "historico",
+        "log"
+      ],
+      "component": "HistoryIcon"
+    },
+    {
+      "name": "award",
+      "label": "Conquistas",
+      "group": "saude",
+      "tags": [
+        "premio",
+        "medalha"
+      ],
+      "component": "AwardIcon"
+    },
+    {
+      "name": "zap",
+      "label": "Automação",
+      "group": "administracao",
+      "tags": [
+        "raio",
+        "automacao"
+      ],
+      "component": "ZapIcon"
+    },
+    {
+      "name": "workflow",
+      "label": "Fluxo",
+      "group": "administracao",
+      "tags": [
+        "fluxo",
+        "processo"
+      ],
+      "component": "WorkflowIcon"
+    },
+    {
+      "name": "arrow-up-circle",
+      "label": "A receber",
+      "group": "financeiro",
+      "tags": [
+        "receber",
+        "entrada"
+      ],
+      "component": "ArrowUpCircleIcon"
+    },
+    {
+      "name": "arrow-down-circle",
+      "label": "A pagar",
+      "group": "financeiro",
+      "tags": [
+        "pagar",
+        "saida"
+      ],
+      "component": "ArrowDownCircleIcon"
+    },
+    {
+      "name": "pie-chart",
+      "label": "Distribuição",
+      "group": "financeiro",
+      "tags": [
+        "pizza",
+        "distribuicao"
+      ],
+      "component": "PieChartIcon"
+    }
+  ]
+}
